@@ -1,0 +1,84 @@
+﻿<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Градиентный фон для всех окон -->
+    <Style Selector="Window">
+        <Setter Property="Background">
+            <Setter.Value>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0" Color="#F8F9FA"/>
+                    <GradientStop Offset="1" Color="#E9ECEF"/>
+                </LinearGradientBrush>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Стиль для текстовых полей -->
+    <Style Selector="TextBox.AuthTextBox">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="MinWidth" Value="320"/>
+        <Setter Property="Padding" Value="14,10"/>
+        <Setter Property="BorderBrush" Value="#CED4DA"/>
+        <Setter Property="BorderThickness" Value="1.5"/>
+        <Setter Property="Background" Value="White"/>
+        <Setter Property="CornerRadius" Value="50"/>
+        <Setter Property="Foreground" Value="#212529"/>
+    </Style>
+
+    <Style Selector="TextBox.AuthTextBox /template/ TextBlock#PART_Watermark">
+        <Setter Property="Foreground" Value="#ADB5BD"/>
+    </Style>
+
+    <!-- При фокусе — меняем цвет рамки -->
+    <Style Selector="TextBox.AuthTextBox:focus /template/ Border#PART_Border">
+        <Setter Property="BorderBrush" Value="#4361EE"/>
+        <Setter Property="BorderThickness" Value="2"/>
+    </Style>
+
+    <!-- Основная кнопка -->
+    <Style Selector="Button.PrimaryButton">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Padding" Value="28,12"/>
+        <Setter Property="Background">
+            <Setter.Value>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0" Color="#4361EE"/>
+                    <GradientStop Offset="1" Color="#3A0CA3"/>
+                </LinearGradientBrush>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="CornerRadius" Value="35"/>
+        <Setter Property="MinWidth" Value="130"/>
+    </Style>
+
+    <Style Selector="Button.PrimaryButton:pointerover">
+        <Setter Property="Background">
+            <Setter.Value>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Offset="0" Color="#3A56D4"/>
+                    <GradientStop Offset="1" Color="#2D0A80"/>
+                </LinearGradientBrush>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Кнопка "Гость" -->
+    <Style Selector="Button.SecondaryButton">
+        <Setter Property="FontSize" Value="16"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Padding" Value="28,12"/>
+        <Setter Property="Background" Value="#E8F5E9"/>
+        <Setter Property="Foreground" Value="#2E7D32"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="CornerRadius" Value="35"/>
+        <Setter Property="MinWidth" Value="130"/>
+    </Style>
+
+    <Style Selector="Button.SecondaryButton:pointerover">
+        <Setter Property="Background" Value="#C8E6C9"/>
+    </Style>
+
+</Styles>

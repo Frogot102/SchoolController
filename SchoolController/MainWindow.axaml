@@ -1,0 +1,59 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="SchoolController.MainWindow"
+        Title="SchoolController"
+        Background="Transparent"> 
+
+
+    <ContentControl>
+        <ContentControl.Content>
+            <Panel>
+                <Panel.Background>
+                    <LinearGradientBrush StartPoint="0,3" EndPoint="1,1">
+                        <GradientStop Offset="0.0" Color="#7FFFD4" />
+                        <GradientStop Offset="1.0" Color="#00FFFF" />
+                    </LinearGradientBrush>
+                </Panel.Background>
+
+
+                <Border Margin="80"
+                        Background="#90FFFFFF"
+                        CornerRadius="80"
+                        Padding="50"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Width="420"
+                        BoxShadow="0 0 200 #1A000000">
+                    <StackPanel Spacing="28">
+                        <TextBlock Text="📚 School controller"
+                                   FontSize="30"
+                                   FontWeight="Bold"
+                                   Foreground="#212529"
+                                   HorizontalAlignment="Center"/>
+
+                        <StackPanel Spacing="18">
+                            <TextBox x:Name="LoginTB"
+                                     Watermark="Имя пользователя"
+                                     Classes="AuthTextBox"
+                                     Tapped="LoginTB_SelectedLogin"/>
+                            <TextBox x:Name="PasswordTB"
+                                     Watermark="Пароль"
+                                     PasswordChar="●"
+                                     Classes="AuthTextBox"
+                                     Tapped="TextBox_SelectedPassword"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal"
+                                    Spacing="20"
+                                    HorizontalAlignment="Center">
+                            <Button Content="Войти" Classes="PrimaryButton" Click="Button_Login" />
+                            <Button Content="Гость" Classes="SecondaryButton" Click="Button_LoginGuest" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <ContentControl x:Name="MainControl" IsVisible="False" />
+            </Panel>
+        </ContentControl.Content>
+    </ContentControl>
+</Window>
